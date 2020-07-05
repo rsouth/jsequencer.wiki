@@ -4,12 +4,13 @@ Welcome to the sequencer wiki!
 
 Describes the currently supported grammar. In future this will need to show from which version a token is available.
 
-## Metadata
+## Header
 
-`:title My Title
-:author Author Name
-:authorEmail author.email@address.here
-:date`
+`:title My Title` adds a title
+
+`:author Author Name` adds an author name
+
+`:date` adds the current date
 
 ## Messages
 
