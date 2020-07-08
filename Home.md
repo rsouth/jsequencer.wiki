@@ -19,14 +19,19 @@ Describes the currently supported grammar. In future this will need to show from
 `Client -> Server`
 Indicates flow from Client to Server
 
+<img src="https://i.ibb.co/qn00j06/image.png" alt="image" border="0" />
+
 `Server -> Client`
-Indicates flow from Server to Client
+Indicates flow back from Server to Client
+
+<img src="https://i.ibb.co/sgCq1jp/image.png" alt="image" border="0" />
 
 `Client -> Server: Request`
-Notes that the message from `Client` to `Server` is a `Request`
+Notes that the type of message being sent from `Client` to `Server` is a `Request`
 
-`Server -> Client: Response`
-Notes that the message from `Server` to `Client` is a `Response`
+<img src="https://i.ibb.co/nnkPxW5/image.png" alt="image" border="0" />
 
 `Server -> Server: Thinking...`
 Self-referential interaction with `Server`
+
+<img src="https://i.ibb.co/jRB2j1J/image.png" alt="image" border="0" />
