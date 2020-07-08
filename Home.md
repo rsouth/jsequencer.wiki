@@ -27,3 +27,6 @@ Notes that the message from `Client` to `Server` is a `Request`
 
 `Server -> Client: Response`
 Notes that the message from `Server` to `Client` is a `Response`
+
+`Server -> Server: Thinking...`
+Self-referential interaction with `Server`
