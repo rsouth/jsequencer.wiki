@@ -31,6 +31,11 @@ Notes that the type of message being sent from `Client` to `Server` is a `Reques
 
 <img src="https://i.ibb.co/nnkPxW5/image.png" alt="image" border="0" />
 
+`Server --> Client: Response`
+Uses a dashed line to represent a reply from `Server` to `Client`.
+
+<img src="https://i.ibb.co/Xk1mq13/image.png" alt="image" border="0">
+
 `Server -> Server: Thinking...`
 Self-referential interaction with `Server`
 
