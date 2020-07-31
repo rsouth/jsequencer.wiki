@@ -40,3 +40,8 @@ Uses a dashed line to represent a reply from `Server` to `Client`.
 Self-referential interaction with `Server`
 
 <img src="https://i.ibb.co/jRB2j1J/image.png" alt="image" border="0" />
+
+`Service -> Server` synchronous interaction
+`Service ->> Server` synchronous interaction
+
+<img src="https://i.ibb.co/qmNcg9c/image.png" alt="image" border="0">
